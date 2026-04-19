@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Easy Travel Elite",
+  "description": "Premium multi-step travel concierge with detailed transit insights and resilient destination discovery.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
